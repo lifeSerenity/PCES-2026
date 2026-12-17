@@ -1,0 +1,1006 @@
+{
+  "configurations": 45,
+  "calls": 1350,
+  "checked_objectives": 1350,
+  "hybrid_certificate_calls": {
+    "open": 230,
+    "closed": 220
+  },
+  "accepted_mip_starts": {
+    "open": 230,
+    "closed": 0
+  },
+  "maximum_elapsed_seconds": {
+    "pces": 0.05095080001046881,
+    "scip_local": 0.10085879999678582,
+    "scip_local_u0": 0.09750149998581037
+  },
+  "strata": {
+    "closed": {
+      "configurations": 22,
+      "complete": {
+        "pces": 22,
+        "scip_local": 22,
+        "scip_local_u0": 22
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 22,
+          "GM": 2.730723747170233,
+          "faster_denominator": 22,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 22,
+          "GM": 0.9921796780897019,
+          "faster_denominator": 10,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 22,
+          "GM": 2.7522472063002192,
+          "faster_denominator": 22,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 5.830299996887334,
+        "scip_local": 13.305850006872788,
+        "scip_local_u0": 5.614274981780909
+      }
+    },
+    "open": {
+      "configurations": 23,
+      "complete": {
+        "pces": 23,
+        "scip_local": 23,
+        "scip_local_u0": 23
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 23,
+          "GM": 2.619097869941515,
+          "faster_denominator": 23,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 23,
+          "GM": 2.7550292206592744,
+          "faster_denominator": 23,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 23,
+          "GM": 0.950660650094582,
+          "faster_denominator": 3,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 4.2367500136606395,
+        "scip_local": 12.47724998393096,
+        "scip_local_u0": 12.403600005200133
+      }
+    },
+    "skipped": {
+      "configurations": 0,
+      "complete": {
+        "pces": 0,
+        "scip_local": 0,
+        "scip_local_u0": 0
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 0,
+          "GM": null,
+          "faster_denominator": 0,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 0,
+          "GM": null,
+          "faster_denominator": 0,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 0,
+          "GM": null,
+          "faster_denominator": 0,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": null,
+        "scip_local": null,
+        "scip_local_u0": null
+      }
+    },
+    "all": {
+      "configurations": 45,
+      "complete": {
+        "pces": 45,
+        "scip_local": 45,
+        "scip_local_u0": 45
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 45,
+          "GM": 2.6730885570522354,
+          "faster_denominator": 45,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 45,
+          "GM": 1.6721931689355554,
+          "faster_denominator": 33,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 45,
+          "GM": 1.5985524918474618,
+          "faster_denominator": 25,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 5.344249977497384,
+        "scip_local": 12.560150003992021,
+        "scip_local_u0": 8.492900000419468
+      }
+    }
+  },
+  "datasets": {
+    "banknote": {
+      "configurations": 9,
+      "complete": {
+        "pces": 9,
+        "scip_local": 9,
+        "scip_local_u0": 9
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 9,
+          "GM": 2.923692958578636,
+          "faster_denominator": 9,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 9,
+          "GM": 3.1838591244471175,
+          "faster_denominator": 9,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 9,
+          "GM": 0.9182859053433592,
+          "faster_denominator": 0,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 4.1945999837480485,
+        "scip_local": 11.095200025010854,
+        "scip_local_u0": 12.403600005200133
+      }
+    },
+    "gas": {
+      "configurations": 9,
+      "complete": {
+        "pces": 9,
+        "scip_local": 9,
+        "scip_local_u0": 9
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 9,
+          "GM": 2.552013894196798,
+          "faster_denominator": 9,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 9,
+          "GM": 1.0961246569046863,
+          "faster_denominator": 3,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 9,
+          "GM": 2.3282150238307326,
+          "faster_denominator": 9,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 6.005350005580112,
+        "scip_local": 12.459399964427575,
+        "scip_local_u0": 5.846049985848367
+      }
+    },
+    "har": {
+      "configurations": 9,
+      "complete": {
+        "pces": 9,
+        "scip_local": 9,
+        "scip_local_u0": 9
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 9,
+          "GM": 2.473537281379818,
+          "faster_denominator": 9,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 9,
+          "GM": 1.831171099981109,
+          "faster_denominator": 8,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 9,
+          "GM": 1.3507952814487603,
+          "faster_denominator": 4,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 5.344249977497384,
+        "scip_local": 15.017300000181422,
+        "scip_local_u0": 5.987500015180558
+      }
+    },
+    "occupancy": {
+      "configurations": 9,
+      "complete": {
+        "pces": 9,
+        "scip_local": 9,
+        "scip_local_u0": 9
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 9,
+          "GM": 3.0486643751374394,
+          "faster_denominator": 9,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 9,
+          "GM": 1.0848227998656839,
+          "faster_denominator": 5,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 9,
+          "GM": 2.810287888044855,
+          "faster_denominator": 8,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 4.056150006363168,
+        "scip_local": 10.612000012770295,
+        "scip_local_u0": 4.323249973822385
+      }
+    },
+    "room": {
+      "configurations": 9,
+      "complete": {
+        "pces": 9,
+        "scip_local": 9,
+        "scip_local_u0": 9
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 9,
+          "GM": 2.4256261235308494,
+          "faster_denominator": 9,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 9,
+          "GM": 1.8859523011687793,
+          "faster_denominator": 8,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 9,
+          "GM": 1.286154544856526,
+          "faster_denominator": 4,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 7.324300007894635,
+        "scip_local": 15.491949976421893,
+        "scip_local_u0": 16.25235000392422
+      }
+    }
+  },
+  "calls_sha256": "ed3435b1df7ba1101ee2df614417510bee524b27736026981eef889251874d08",
+  "cases": {
+    "000_primary_room": {
+      "dataset": "room",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.00181714998325333,
+        "scip_local": 0.006759000039892271,
+        "scip_local_u0": 0.007302850019186735
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 113354
+    },
+    "001_primary_room": {
+      "dataset": "room",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.0018753500189632177,
+        "scip_local": 0.0042258000175934285,
+        "scip_local_u0": 0.004550549987470731
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 111922
+    },
+    "002_primary_room": {
+      "dataset": "room",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.0022106500109657645,
+        "scip_local": 0.005444200010970235,
+        "scip_local_u0": 0.006074500008253381
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 80616
+    },
+    "003_primary_room": {
+      "dataset": "room",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.007319750002352521,
+        "scip_local": 0.019158950017299503,
+        "scip_local_u0": 0.02141854999354109
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 389808
+    },
+    "004_primary_room": {
+      "dataset": "room",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.007324300007894635,
+        "scip_local": 0.015491949976421893,
+        "scip_local_u0": 0.015298700018320233
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 381056
+    },
+    "005_primary_room": {
+      "dataset": "room",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.009030549990711734,
+        "scip_local": 0.014916949963662773,
+        "scip_local_u0": 0.01625235000392422
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 381608
+    },
+    "006_primary_room": {
+      "dataset": "room",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.020316599955549464,
+        "scip_local": 0.05776844997308217,
+        "scip_local_u0": 0.020111349993385375
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 2420403
+    },
+    "007_primary_room": {
+      "dataset": "room",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.01779400001396425,
+        "scip_local": 0.042381250008475035,
+        "scip_local_u0": 0.017989400017540902
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 2414447
+    },
+    "008_primary_room": {
+      "dataset": "room",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.018393649981589988,
+        "scip_local": 0.041824349988019094,
+        "scip_local_u0": 0.01882145000854507
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 2378712
+    },
+    "021_primary_occupancy": {
+      "dataset": "occupancy",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.0010976999765262008,
+        "scip_local": 0.004764400015119463,
+        "scip_local_u0": 0.0010432999988552183
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 44263
+    },
+    "022_primary_occupancy": {
+      "dataset": "occupancy",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.000987200008239597,
+        "scip_local": 0.003985400020610541,
+        "scip_local_u0": 0.001033000007737428
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 43491
+    },
+    "023_primary_occupancy": {
+      "dataset": "occupancy",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.0009521999745629728,
+        "scip_local": 0.0039085000462364405,
+        "scip_local_u0": 0.0009451000078115612
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 24786
+    },
+    "024_primary_occupancy": {
+      "dataset": "occupancy",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.004056150006363168,
+        "scip_local": 0.014051550009753555,
+        "scip_local_u0": 0.004323249973822385
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 111673
+    },
+    "025_primary_occupancy": {
+      "dataset": "occupancy",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.006115800002589822,
+        "scip_local": 0.010612000012770295,
+        "scip_local_u0": 0.012145849992521107
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 105974
+    },
+    "026_primary_occupancy": {
+      "dataset": "occupancy",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.0038426000101026148,
+        "scip_local": 0.010467300016898662,
+        "scip_local_u0": 0.0037090000114403665
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 111511
+    },
+    "027_primary_occupancy": {
+      "dataset": "occupancy",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.016312649997416884,
+        "scip_local": 0.054744699998991564,
+        "scip_local_u0": 0.016318700014380738
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 1457462
+    },
+    "028_primary_occupancy": {
+      "dataset": "occupancy",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.014683599991258234,
+        "scip_local": 0.03628289999323897,
+        "scip_local_u0": 0.015286149980966002
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 1456462
+    },
+    "029_primary_occupancy": {
+      "dataset": "occupancy",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.015409749990794808,
+        "scip_local": 0.035896999994292855,
+        "scip_local_u0": 0.015266000002156943
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 1432462
+    },
+    "042_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.0015090999659150839,
+        "scip_local": 0.005701499991118908,
+        "scip_local_u0": 0.001498950005043298
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 127304
+    },
+    "043_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.0015241000219248235,
+        "scip_local": 0.004422200028784573,
+        "scip_local_u0": 0.0013983999961055815
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 129909
+    },
+    "044_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.001491300034103915,
+        "scip_local": 0.004550149984424934,
+        "scip_local_u0": 0.0014573500084225088
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 120281
+    },
+    "045_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.006178849987918511,
+        "scip_local": 0.01641104998998344,
+        "scip_local_u0": 0.0062029499968048185
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 537466
+    },
+    "046_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.006005350005580112,
+        "scip_local": 0.01240914998925291,
+        "scip_local_u0": 0.005846049985848367
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 544944
+    },
+    "047_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.005655249988194555,
+        "scip_local": 0.012459399964427575,
+        "scip_local_u0": 0.005276299983961508
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 549646
+    },
+    "048_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.031803600024431944,
+        "scip_local": 0.0952388500154484,
+        "scip_local_u0": 0.09242679999442771
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 1895333
+    },
+    "049_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.022968700010096654,
+        "scip_local": 0.043214800010900944,
+        "scip_local_u0": 0.02210969998850487
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 1944331
+    },
+    "050_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.022396699991077185,
+        "scip_local": 0.045129750011255965,
+        "scip_local_u0": 0.022520450002048165
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 1937921
+    },
+    "063_primary_har": {
+      "dataset": "har",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.0020916500070597976,
+        "scip_local": 0.015215599996736273,
+        "scip_local_u0": 0.008492900000419468
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 123156
+    },
+    "064_primary_har": {
+      "dataset": "har",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.0021244999952614307,
+        "scip_local": 0.005346999998437241,
+        "scip_local_u0": 0.005875199974980205
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 123420
+    },
+    "065_primary_har": {
+      "dataset": "har",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.0026778000174090266,
+        "scip_local": 0.005073200038168579,
+        "scip_local_u0": 0.005587299994658679
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 108224
+    },
+    "066_primary_har": {
+      "dataset": "har",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.006159999960800633,
+        "scip_local": 0.015017300000181422,
+        "scip_local_u0": 0.005987500015180558
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 631126
+    },
+    "067_primary_har": {
+      "dataset": "har",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.005344249977497384,
+        "scip_local": 0.012560150003992021,
+        "scip_local_u0": 0.005382499977713451
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 622690
+    },
+    "068_primary_har": {
+      "dataset": "har",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.005234899988863617,
+        "scip_local": 0.011698950023856014,
+        "scip_local_u0": 0.0053351000242400914
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 626859
+    },
+    "069_primary_har": {
+      "dataset": "har",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.031998149963328615,
+        "scip_local": 0.07849360001273453,
+        "scip_local_u0": 0.08922609998262487
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 2502078
+    },
+    "070_primary_har": {
+      "dataset": "har",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.02493980000144802,
+        "scip_local": 0.04488210001727566,
+        "scip_local_u0": 0.05009985002106987
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 2502151
+    },
+    "071_primary_har": {
+      "dataset": "har",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.02644014998804778,
+        "scip_local": 0.04674394999165088,
+        "scip_local_u0": 0.046747750020585954
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 2476639
+    },
+    "084_primary_banknote": {
+      "dataset": "banknote",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.001575949980178848,
+        "scip_local": 0.00505820001126267,
+        "scip_local_u0": 0.005680600006598979
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 52308
+    },
+    "085_primary_banknote": {
+      "dataset": "banknote",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.0010938500054180622,
+        "scip_local": 0.00384844999643974,
+        "scip_local_u0": 0.0042363000102341175
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 53213
+    },
+    "086_primary_banknote": {
+      "dataset": "banknote",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.001112400001147762,
+        "scip_local": 0.004204700002446771,
+        "scip_local_u0": 0.00441520000458695
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 51781
+    },
+    "087_primary_banknote": {
+      "dataset": "banknote",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.00575010001193732,
+        "scip_local": 0.015059800003655255,
+        "scip_local_u0": 0.01631230002385564
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 212434
+    },
+    "088_primary_banknote": {
+      "dataset": "banknote",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.0041945999837480485,
+        "scip_local": 0.013346749998163432,
+        "scip_local_u0": 0.013661350007168949
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 215950
+    },
+    "089_primary_banknote": {
+      "dataset": "banknote",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.004146199993556365,
+        "scip_local": 0.010487500025192276,
+        "scip_local_u0": 0.011069949978264049
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 217509
+    },
+    "090_primary_banknote": {
+      "dataset": "banknote",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.006313600024441257,
+        "scip_local": 0.015786050003953278,
+        "scip_local_u0": 0.018012150016147643
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 227806
+    },
+    "091_primary_banknote": {
+      "dataset": "banknote",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.004709100001491606,
+        "scip_local": 0.01247724998393096,
+        "scip_local_u0": 0.01386790000833571
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 232016
+    },
+    "092_primary_banknote": {
+      "dataset": "banknote",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.0042367500136606395,
+        "scip_local": 0.011095200025010854,
+        "scip_local_u0": 0.012403600005200133
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 233575
+    }
+  },
+  "derived_view": true,
+  "parent_panel": "primary",
+  "parent_archive_sha256": "b7c8588a2e2ea2b6a710b1b74b8fae1ab40c25cfc31f2ff407cb5f77fff8b25b",
+  "selection": [
+    "pces",
+    "scip_local",
+    "scip_local_u0"
+  ],
+  "additional_timed_calls": 0
+}

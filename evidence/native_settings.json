@@ -1,0 +1,13 @@
+{
+  "scip_version": "10.0.2",
+  "scip_feasibility_tolerance": 1e-06,
+  "scip_epsilon": 1e-09,
+  "highs_version": "1.15.1",
+  "highs_primal_feasibility_tolerance": 1e-07,
+  "highs_mip_feasibility_tolerance": 1e-06,
+  "native_relative_gap_limit": 0,
+  "native_absolute_gap_limit": 0,
+  "single_thread": true,
+  "scip_highs_cpsat_random_seed": 20261105,
+  "scenario_bnb_scip_random_seed": 20261109
+}

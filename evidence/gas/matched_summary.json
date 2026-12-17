@@ -1,0 +1,334 @@
+{
+  "configurations": 9,
+  "calls": 270,
+  "checked_objectives": 270,
+  "hybrid_certificate_calls": {
+    "closed": 80,
+    "open": 10
+  },
+  "accepted_mip_starts": {
+    "closed": 0,
+    "open": 10
+  },
+  "maximum_elapsed_seconds": {
+    "pces": 0.044588199991267174,
+    "scip_local": 0.09890169999562204,
+    "scip_local_u0": 0.09681399998953566
+  },
+  "strata": {
+    "closed": {
+      "configurations": 8,
+      "complete": {
+        "pces": 8,
+        "scip_local": 8,
+        "scip_local_u0": 8
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 8,
+          "GM": 2.506011022744846,
+          "faster_denominator": 8,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 8,
+          "GM": 1.0051872523794505,
+          "faster_denominator": 5,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 8,
+          "GM": 2.4930787938393455,
+          "faster_denominator": 8,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 5.771350013674237,
+        "scip_local": 12.26320001296699,
+        "scip_local_u0": 5.663350006216206
+      }
+    },
+    "open": {
+      "configurations": 1,
+      "complete": {
+        "pces": 1,
+        "scip_local": 1,
+        "scip_local_u0": 1
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 1,
+          "GM": 2.511158637886084,
+          "faster_denominator": 1,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 1,
+          "GM": 2.497823981742318,
+          "faster_denominator": 1,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 1,
+          "GM": 1.0053385091348448,
+          "faster_denominator": 1,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 36.79884999291971,
+        "scip_local": 92.4077500239946,
+        "scip_local_u0": 91.917050012853
+      }
+    },
+    "skipped": {
+      "configurations": 0,
+      "complete": {
+        "pces": 0,
+        "scip_local": 0,
+        "scip_local_u0": 0
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 0,
+          "GM": null,
+          "faster_denominator": 0,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 0,
+          "GM": null,
+          "faster_denominator": 0,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 0,
+          "GM": null,
+          "faster_denominator": 0,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": null,
+        "scip_local": null,
+        "scip_local_u0": null
+      }
+    },
+    "all": {
+      "configurations": 9,
+      "complete": {
+        "pces": 9,
+        "scip_local": 9,
+        "scip_local_u0": 9
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 9,
+          "GM": 2.5065824584964425,
+          "faster_denominator": 9,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 9,
+          "GM": 1.1121691533201865,
+          "faster_denominator": 6,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 9,
+          "GM": 2.2537780795425575,
+          "faster_denominator": 9,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 5.875100003322586,
+        "scip_local": 12.605750001966953,
+        "scip_local_u0": 5.865900020580739
+      }
+    }
+  },
+  "datasets": {
+    "gas": {
+      "configurations": 9,
+      "complete": {
+        "pces": 9,
+        "scip_local": 9,
+        "scip_local_u0": 9
+      },
+      "ratios": {
+        "scip_local/pces": {
+          "common": 9,
+          "GM": 2.5065824584964425,
+          "faster_denominator": 9,
+          "tie": 0
+        },
+        "scip_local_u0/pces": {
+          "common": 9,
+          "GM": 1.1121691533201865,
+          "faster_denominator": 6,
+          "tie": 0
+        },
+        "scip_local/scip_local_u0": {
+          "common": 9,
+          "GM": 2.2537780795425575,
+          "faster_denominator": 9,
+          "tie": 0
+        }
+      },
+      "median_of_config_medians_ms": {
+        "pces": 5.875100003322586,
+        "scip_local": 12.605750001966953,
+        "scip_local_u0": 5.865900020580739
+      }
+    }
+  },
+  "calls_sha256": "af07bb08134d797253e3ae4860197e66e66f3edefd0f14b2afdb88577e223c69",
+  "cases": {
+    "042_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.0015013499651104212,
+        "scip_local": 0.006076800025766715,
+        "scip_local_u0": 0.001537400035886094
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 127304
+    },
+    "043_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.0014836499758530408,
+        "scip_local": 0.004353800002718344,
+        "scip_local_u0": 0.0015702499658800662
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 129909
+    },
+    "044_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.0015270500152837485,
+        "scip_local": 0.004202849988359958,
+        "scip_local_u0": 0.00145414998405613
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 120281
+    },
+    "045_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.005970850004814565,
+        "scip_local": 0.016857250011526048,
+        "scip_local_u0": 0.006227100006071851
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 537466
+    },
+    "046_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.005667600024025887,
+        "scip_local": 0.011920650023967028,
+        "scip_local_u0": 0.0054607999918516725
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 544944
+    },
+    "047_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.005875100003322586,
+        "scip_local": 0.012605750001966953,
+        "scip_local_u0": 0.005865900020580739
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 549646
+    },
+    "048_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "open",
+      "median_seconds": {
+        "pces": 0.03679884999291971,
+        "scip_local": 0.0924077500239946,
+        "scip_local_u0": 0.091917050012853
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 1895333
+    },
+    "049_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.022794949996750802,
+        "scip_local": 0.04376860003685579,
+        "scip_local_u0": 0.02280649999738671
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 1944331
+    },
+    "050_primary_gas": {
+      "dataset": "gas",
+      "certificate_outcome": "closed",
+      "median_seconds": {
+        "pces": 0.022361450013704598,
+        "scip_local": 0.04349250000086613,
+        "scip_local_u0": 0.02249735000077635
+      },
+      "complete": {
+        "pces": true,
+        "scip_local": true,
+        "scip_local_u0": true
+      },
+      "objective": 1937921
+    }
+  },
+  "derived_view": true,
+  "parent_panel": "primary",
+  "parent_archive_sha256": "7026ffa6766e2378e730d599dd602960d75510c571316687077b0157ed501076",
+  "selection": [
+    "pces",
+    "scip_local",
+    "scip_local_u0"
+  ],
+  "additional_timed_calls": 0
+}

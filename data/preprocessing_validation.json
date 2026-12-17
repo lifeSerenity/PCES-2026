@@ -1,0 +1,147 @@
+{
+  "preparation_script_sha256": "5fb76af199850852dffe4e99b08ae9087b208d28ce9647da63d519da21c0ab8b",
+  "scope": "All five UCI archives, one Windows x64 environment. Compare uncompressed NPY members before rebuilding models.",
+  "datasets": {
+    "room": {
+      "python": "3.11.17",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0"
+      },
+      "seed": 20261105,
+      "score_scale": 2000,
+      "raw_archive_sha256": "a0db79ee96ea297c22458ac77a28fba20d41246e75d24b2655ca3ab624cc08fd",
+      "score_sha256": "21e143efbfc563a41bb58b98f2d390bbb917137d7935383257726d0dd6fdabba",
+      "score_members_sha256": {
+        "protected.npy": "acab35990036a0e5ae14733ec2133bcdf6c6d528bbdd11eb67d483cf3f04926c",
+        "uncertain.npy": "37cb2c658a0332fb4a661b71b5773ea35ddf3f1c9c41868675c1614267984b70",
+        "y.npy": "0d6d423b4ef070b8af3669b2d4a2faba12515df7bd9ad96f5ccae3eff0a750f5",
+        "segment.npy": "59228fa704c7b6169e2b19f990fdcbfbf25caee5343dd5c40887f98e2b5d0b68",
+        "full_lr.npy": "2bfe50b0d17fffd9c9ae4d97fbeae6085eae49cadacd1b0e2e7c4628a57e181a",
+        "full_rf.npy": "ca3cecedd8cf5239ad337cbf22abea200cba168a4058a357a592e989b705e43a"
+      },
+      "split_members_sha256": {
+        "train.npy": "4d32c3df69c2c0885ab384b37d89a1da09030b95a8dce5d33aa9d83f43ab569d",
+        "validation.npy": "88860c1924c799f7a7a7fb8d16aa3cca2950f038f6a1bca6b0d249e37c2943d8",
+        "test.npy": "1d73f1eb4e3e106e3eb400bfefdc2457e7f4a19c7d6090570da028823f7c3381"
+      },
+      "arrays_match": true
+    },
+    "occupancy": {
+      "python": "3.11.17",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0"
+      },
+      "seed": 20261105,
+      "score_scale": 2000,
+      "raw_archive_sha256": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a",
+      "score_sha256": "3125edad3ea86dbd148747c1b502359ec6d7370334516f05228b57e02bf3fce4",
+      "score_members_sha256": {
+        "protected.npy": "1a4d5ea637cfa7dbf4483c5239976383db2fadff6424e5797dd4818874480414",
+        "uncertain.npy": "b7197377486de710b5adb930b2bcc8631ae441b12658ae0c16520ca82502d43d",
+        "y.npy": "aabd2792876c1dfdfbe6b3bc2802cc9c9660a2a0cf5e83a3c96d1a6e13264547",
+        "segment.npy": "f8cc83bb95b73c32c861a55b2b54f42fbd33a493c0f64718f9738480cf496d46",
+        "full_lr.npy": "ce4c355b8072bc15abece80290ed7aa2cd15ee0f3bbec0cee7b8d545cd7fab3d",
+        "full_rf.npy": "c966d8454b4cb682f7fc5f759e0e0ce171d0bb364c1fdbac359603d3087b404b"
+      },
+      "split_members_sha256": {
+        "train.npy": "e74bf441237c57be92f4ece73fff949cf006a3c58718a4c94fb6ee8e4cf203b8",
+        "validation.npy": "d679f853170739785fd893160c5b8a5c8e128295611306b32ca4beacf843da17",
+        "test.npy": "9d2f7492b6af0328c9f024384940094acbe3163937aa2cfd5829956063d61f37"
+      },
+      "arrays_match": true
+    },
+    "gas": {
+      "python": "3.11.17",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0"
+      },
+      "seed": 20261105,
+      "score_scale": 2000,
+      "raw_archive_sha256": "91e8f466f202e7a093d657673ce47311c3e90416f7df3057966058961c351fe4",
+      "score_sha256": "6b9e8502a0595e8f6d279869caf8db341e1f0d017bd345c7e988466a65b33324",
+      "score_members_sha256": {
+        "protected.npy": "71283d1a30ad57d6243041ad6b6c49b53d5d035863ea9bcaaa21fcc15817b59f",
+        "uncertain.npy": "19b55867830ecea0715fb7c56e1de641913bc46bda90b6ca1dcf2c5e71b63ab9",
+        "y.npy": "a6d241957a1323b0af571b05668ce7d463d0b11913aecca9e6b532b407f1aee9",
+        "segment.npy": "da1f23caf865d162dcc67038c9c12253357a8f12b7ac3611da2290a821358682",
+        "full_lr.npy": "3b29559feb9366f68a5f0e0455c70e0a4d952772ea7da031e2511759400567a5",
+        "full_rf.npy": "48a777064e2da0652c102d1d6232ef105f60bcc8fe7ede767799f1ea47bfc88b"
+      },
+      "split_members_sha256": {
+        "train.npy": "5305e58a1385ed0e75e234114c07954eb03819d010ae60c66ac04ad690293674",
+        "validation.npy": "72e4d65c40bd7e6fbd2ab42a4f133fbbcc966b70e793707e88e26b50fd7db96f",
+        "test.npy": "371e2eb02d38c81e96d54fe951ec8d461c0e481de5a9ff5297ac7ffae2d26850"
+      },
+      "arrays_match": true
+    },
+    "har": {
+      "python": "3.11.17",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0"
+      },
+      "seed": 20261105,
+      "score_scale": 2000,
+      "raw_archive_sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+      "score_sha256": "64fa058a232243e10a1f116cc470b9fb57a639583c8807581c04eed16a9913d1",
+      "score_members_sha256": {
+        "y.npy": "9d5716efc052eef2d1d70f8305288a38d6b2eaa0f3a3a5d7c28442ed41e6d31f",
+        "segment.npy": "533a077ec7167a3aa8f43f086897fc6a7bfd3c61d3fa8a6894f50c95562b3da3",
+        "protected.npy": "bc3658026d5e5d07efb81617f9c2c44d6101b8a468ac0e3765ad03a7affc85f9",
+        "uncertain.npy": "c1d01da5642ee68f5821cc64f015e6bbe468118e036c2d696384472ae9a00f3c",
+        "full_lr.npy": "2f5fe1f75da5f248262db4f5751c1c5ba3d9203b21b30b3746e719d0f6eeea0b",
+        "full_rf.npy": "b2b8129883cfb6fa16d9b2f4843535e8f4c672f4f1c6821523a2fb73e351f560"
+      },
+      "split_members_sha256": {
+        "train.npy": "607d926309168bcfad89272ba612217508ad17cd11fdea6e9ed60ab1592abaaa",
+        "validation.npy": "4d3d5774f72762b8d86568d0029dd50301a787df41dcd100188c5adc488547c8",
+        "test.npy": "cf7497d0cdaf33cabf9b919ec5c75d32d554a5a2d7f01ad5e644cbe02fd0355b"
+      },
+      "arrays_match": true
+    },
+    "banknote": {
+      "python": "3.11.17",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0"
+      },
+      "seed": 20261105,
+      "score_scale": 2000,
+      "raw_archive_sha256": "1e2acd9a2085fadf3d8145c12d3d22af853320d52294a6590c2eaf75fdc05227",
+      "score_sha256": "c5af32cdbe769e5865b571faf3da094d79f4241d97c75e3fbbb2c04cd122daba",
+      "score_members_sha256": {
+        "y.npy": "ce74547885d010da8943fa2c6f5d329751f8faa28bace340ca35617612d71c4b",
+        "segment.npy": "c7b98a060d0f91f81339cd127020bd5e5e5b659a56de740e2a6d215154ae16d6",
+        "protected.npy": "1feda80e512eb79e3d35bfabe44d398805a2d8ff94dcef5a3bc6c4cedb2daa7e",
+        "uncertain.npy": "8d5bce0ec7484aa39ec677df3f75e77d6baa6d13899587b03ef2f80de95c0dd1",
+        "full_lr.npy": "71ce7cc122d5de8d1ea34f095191f35b71e150d0c312a5d0a899c8d8ed363f12",
+        "full_rf.npy": "5810d3bdf81c8f26eae4caf100db43cf11be08a1db867cffe864dda1b74783a6"
+      },
+      "split_members_sha256": {
+        "train.npy": "8f277267684c67cd292a60bf89838382c5256a9c45d03eb3e13a48cad198e5c4",
+        "validation.npy": "c573c6e9876fda4b3741af2c82b2128b429d2b86b384e575c7c8790ed1a036d4",
+        "test.npy": "f3ad2e249943b546cce7c14f3c50ebe1ea80d2fd42e93d22c4661418771f5d66"
+      },
+      "arrays_match": true
+    }
+  },
+  "source_manifest_sha256": "2d76a262883dce938b92f099923803066375af8b45f38eaeca51d8022345d557"
+}

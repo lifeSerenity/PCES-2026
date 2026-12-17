@@ -1,0 +1,1429 @@
+{
+  "passed": true,
+  "configurations": 9,
+  "scope": "Untimed local compilation; query counters come from frozen measured calls.",
+  "max_options_configuration_counts": {
+    "1": 6,
+    "3": 3
+  },
+  "no_nontrivial_component_configs": 6,
+  "definitions": {
+    "nontrivial": "A component whose final continuation-safe local table contains more than one state.",
+    "pair_candidates": "Actual candidate checks reported by the final group merge; a closed-form certificate uses zero.",
+    "missing_counter": "Unknown for a route that did not report it; never inferred as zero except a route performing no such operation.",
+    "full_profile_pair_candidates": "Measured direct-profile control, separate from default PCES work."
+  },
+  "datasets": {
+    "gas": {
+      "configurations": 9,
+      "max_options": {
+        "min": 1,
+        "median": 1,
+        "max": 3
+      },
+      "local_states": {
+        "min": 64,
+        "median": 256,
+        "max": 1099
+      },
+      "component_count": {
+        "min": 64,
+        "median": 256,
+        "max": 1024
+      },
+      "nontrivial_fraction": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.06640625
+      },
+      "nontrivial_fraction_pooled": 0.050595238095238096,
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "full_profile_pair_candidates": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 708.0
+      },
+      "max_options_configuration_counts": {
+        "1": 6,
+        "3": 3
+      }
+    }
+  },
+  "configs": [
+    {
+      "id": "042_primary_gas",
+      "name": "gas",
+      "n": 64,
+      "h": 1,
+      "model_sha256": "56cbf5629536544f552b12a2ce9dd0739e870341f87aa663f37d6484fc6738e4",
+      "binary_variables": 384,
+      "component_count": 64,
+      "max_options": 1,
+      "local_size_histogram": {
+        "1": 64
+      },
+      "nontrivial_components": 0,
+      "nontrivial_fraction": 0.0,
+      "local_states": 64,
+      "local_statistics": {
+        "component_count": 64,
+        "local_states_raw": 365,
+        "local_states": 64,
+        "candidate_assignments": 384,
+        "exactly_one_components": 64,
+        "binary_assignment_space": 4096,
+        "reduced_candidate_assignments": 384,
+        "local_enumeration_nodes": 0,
+        "local_pruned_nodes": 0,
+        "local_feasible_leaves": 384,
+        "exactly_one_blocks": 0,
+        "block_compiled_components": 0,
+        "local_cache_hits": 0,
+        "redundant_constraints_removed": 0
+      },
+      "measured_default_calls": [
+        {
+          "repeat": 0,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.0014953999780118465
+        },
+        {
+          "repeat": 1,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.0015150999533943832
+        },
+        {
+          "repeat": 2,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.0014997999533079565
+        },
+        {
+          "repeat": 3,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.0014833000022917986
+        },
+        {
+          "repeat": 4,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.0015252000303007662
+        },
+        {
+          "repeat": 5,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.0014836000045761466
+        },
+        {
+          "repeat": 6,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.0014744999934919178
+        },
+        {
+          "repeat": 7,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.0017629999783821404
+        },
+        {
+          "repeat": 8,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.001502899976912886
+        },
+        {
+          "repeat": 9,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 127304,
+          "complete": true,
+          "seconds": 0.0015547999646514654
+        }
+      ],
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_pair_candidates_known_calls": 10,
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes_known_calls": 10,
+      "full_profile_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "full_profile_states": {
+        "min": 64,
+        "median": 64.0,
+        "max": 64
+      },
+      "full_profile_events": {
+        "min": 46,
+        "median": 46.0,
+        "max": 46
+      }
+    },
+    {
+      "id": "043_primary_gas",
+      "name": "gas",
+      "n": 64,
+      "h": 8,
+      "model_sha256": "fc97682ba6da385665640d11673db747388162704452fc5ec75cd04180ef0142",
+      "binary_variables": 384,
+      "component_count": 64,
+      "max_options": 1,
+      "local_size_histogram": {
+        "1": 64
+      },
+      "nontrivial_components": 0,
+      "nontrivial_fraction": 0.0,
+      "local_states": 64,
+      "local_statistics": {
+        "component_count": 64,
+        "local_states_raw": 365,
+        "local_states": 64,
+        "candidate_assignments": 384,
+        "exactly_one_components": 64,
+        "binary_assignment_space": 4096,
+        "reduced_candidate_assignments": 384,
+        "local_enumeration_nodes": 0,
+        "local_pruned_nodes": 0,
+        "local_feasible_leaves": 384,
+        "exactly_one_blocks": 0,
+        "block_compiled_components": 0,
+        "local_cache_hits": 0,
+        "redundant_constraints_removed": 0
+      },
+      "measured_default_calls": [
+        {
+          "repeat": 0,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.001506500004325062
+        },
+        {
+          "repeat": 1,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.001851599954534322
+        },
+        {
+          "repeat": 2,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.001444399997126311
+        },
+        {
+          "repeat": 3,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.0014805999817326665
+        },
+        {
+          "repeat": 4,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.0017873999895527959
+        },
+        {
+          "repeat": 5,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.0014866999699734151
+        },
+        {
+          "repeat": 6,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.0014177000266499817
+        },
+        {
+          "repeat": 7,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.001421299995854497
+        },
+        {
+          "repeat": 8,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.0014780000201426446
+        },
+        {
+          "repeat": 9,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 129909,
+          "complete": true,
+          "seconds": 0.00165200000628829
+        }
+      ],
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_pair_candidates_known_calls": 10,
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes_known_calls": 10,
+      "full_profile_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "full_profile_states": {
+        "min": 8,
+        "median": 8.0,
+        "max": 8
+      },
+      "full_profile_events": {
+        "min": 8,
+        "median": 8.0,
+        "max": 8
+      }
+    },
+    {
+      "id": "044_primary_gas",
+      "name": "gas",
+      "n": 64,
+      "h": 32,
+      "model_sha256": "9e0ff81b16c3c16072408dd18a416d8bfb10be52db91f7c39d18ace9102f6f73",
+      "binary_variables": 384,
+      "component_count": 64,
+      "max_options": 1,
+      "local_size_histogram": {
+        "1": 64
+      },
+      "nontrivial_components": 0,
+      "nontrivial_fraction": 0.0,
+      "local_states": 64,
+      "local_statistics": {
+        "component_count": 64,
+        "local_states_raw": 365,
+        "local_states": 64,
+        "candidate_assignments": 384,
+        "exactly_one_components": 64,
+        "binary_assignment_space": 4096,
+        "reduced_candidate_assignments": 384,
+        "local_enumeration_nodes": 0,
+        "local_pruned_nodes": 0,
+        "local_feasible_leaves": 384,
+        "exactly_one_blocks": 0,
+        "block_compiled_components": 0,
+        "local_cache_hits": 0,
+        "redundant_constraints_removed": 0
+      },
+      "measured_default_calls": [
+        {
+          "repeat": 0,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.0016485999803990126
+        },
+        {
+          "repeat": 1,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.0018984999624080956
+        },
+        {
+          "repeat": 2,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.0015503999893553555
+        },
+        {
+          "repeat": 3,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.0014047999866306782
+        },
+        {
+          "repeat": 4,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.0015395000227726996
+        },
+        {
+          "repeat": 5,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.01019950001500547
+        },
+        {
+          "repeat": 6,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.0015146000077947974
+        },
+        {
+          "repeat": 7,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.0013948000269010663
+        },
+        {
+          "repeat": 8,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.001411000033840537
+        },
+        {
+          "repeat": 9,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 120281,
+          "complete": true,
+          "seconds": 0.0014606000040657818
+        }
+      ],
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_pair_candidates_known_calls": 10,
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes_known_calls": 10,
+      "full_profile_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "full_profile_states": {
+        "min": 2,
+        "median": 2.0,
+        "max": 2
+      },
+      "full_profile_events": {
+        "min": 2,
+        "median": 2.0,
+        "max": 2
+      }
+    },
+    {
+      "id": "045_primary_gas",
+      "name": "gas",
+      "n": 256,
+      "h": 1,
+      "model_sha256": "3eed9c8c9aa9d30275ad6b9140985f0a6a8c31cab1ff01d7275f939a87adc2a5",
+      "binary_variables": 1536,
+      "component_count": 256,
+      "max_options": 1,
+      "local_size_histogram": {
+        "1": 256
+      },
+      "nontrivial_components": 0,
+      "nontrivial_fraction": 0.0,
+      "local_states": 256,
+      "local_statistics": {
+        "component_count": 256,
+        "local_states_raw": 1444,
+        "local_states": 256,
+        "candidate_assignments": 1536,
+        "exactly_one_components": 256,
+        "binary_assignment_space": 16384,
+        "reduced_candidate_assignments": 1536,
+        "local_enumeration_nodes": 0,
+        "local_pruned_nodes": 0,
+        "local_feasible_leaves": 1536,
+        "exactly_one_blocks": 0,
+        "block_compiled_components": 0,
+        "local_cache_hits": 0,
+        "redundant_constraints_removed": 0
+      },
+      "measured_default_calls": [
+        {
+          "repeat": 0,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.006395900039933622
+        },
+        {
+          "repeat": 1,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.006168599997181445
+        },
+        {
+          "repeat": 2,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.006285999959800392
+        },
+        {
+          "repeat": 3,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.005961599992588162
+        },
+        {
+          "repeat": 4,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.005805199965834618
+        },
+        {
+          "repeat": 5,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.005877899995539337
+        },
+        {
+          "repeat": 6,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.005792799987830222
+        },
+        {
+          "repeat": 7,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.005793999996967614
+        },
+        {
+          "repeat": 8,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.0071853999979794025
+        },
+        {
+          "repeat": 9,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 537466,
+          "complete": true,
+          "seconds": 0.005980100017040968
+        }
+      ],
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_pair_candidates_known_calls": 10,
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes_known_calls": 10,
+      "full_profile_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "full_profile_states": {
+        "min": 256,
+        "median": 256.0,
+        "max": 256
+      },
+      "full_profile_events": {
+        "min": 176,
+        "median": 176.0,
+        "max": 176
+      }
+    },
+    {
+      "id": "046_primary_gas",
+      "name": "gas",
+      "n": 256,
+      "h": 8,
+      "model_sha256": "365fd6c0ed4d63408c39f8d5dfda0ac7653d879fa866a3f38dbc72e4cda73a61",
+      "binary_variables": 1536,
+      "component_count": 256,
+      "max_options": 1,
+      "local_size_histogram": {
+        "1": 256
+      },
+      "nontrivial_components": 0,
+      "nontrivial_fraction": 0.0,
+      "local_states": 256,
+      "local_statistics": {
+        "component_count": 256,
+        "local_states_raw": 1444,
+        "local_states": 256,
+        "candidate_assignments": 1536,
+        "exactly_one_components": 256,
+        "binary_assignment_space": 16384,
+        "reduced_candidate_assignments": 1536,
+        "local_enumeration_nodes": 0,
+        "local_pruned_nodes": 0,
+        "local_feasible_leaves": 1536,
+        "exactly_one_blocks": 0,
+        "block_compiled_components": 0,
+        "local_cache_hits": 0,
+        "redundant_constraints_removed": 0
+      },
+      "measured_default_calls": [
+        {
+          "repeat": 0,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.00585969997337088
+        },
+        {
+          "repeat": 1,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.005315400019753724
+        },
+        {
+          "repeat": 2,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.005693299986887723
+        },
+        {
+          "repeat": 3,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.005498299957253039
+        },
+        {
+          "repeat": 4,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.005558399949222803
+        },
+        {
+          "repeat": 5,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.005669300036970526
+        },
+        {
+          "repeat": 6,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.0056659000110812485
+        },
+        {
+          "repeat": 7,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.005741500004660338
+        },
+        {
+          "repeat": 8,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.005473700002767146
+        },
+        {
+          "repeat": 9,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 544944,
+          "complete": true,
+          "seconds": 0.0062136000487953424
+        }
+      ],
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_pair_candidates_known_calls": 10,
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes_known_calls": 10,
+      "full_profile_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "full_profile_states": {
+        "min": 32,
+        "median": 32.0,
+        "max": 32
+      },
+      "full_profile_events": {
+        "min": 32,
+        "median": 32.0,
+        "max": 32
+      }
+    },
+    {
+      "id": "047_primary_gas",
+      "name": "gas",
+      "n": 256,
+      "h": 32,
+      "model_sha256": "756ff6553a4e5ba0e58b4c968f3526a45a1eee865f7b622d0b867b49bb0918e7",
+      "binary_variables": 1536,
+      "component_count": 256,
+      "max_options": 1,
+      "local_size_histogram": {
+        "1": 256
+      },
+      "nontrivial_components": 0,
+      "nontrivial_fraction": 0.0,
+      "local_states": 256,
+      "local_statistics": {
+        "component_count": 256,
+        "local_states_raw": 1444,
+        "local_states": 256,
+        "candidate_assignments": 1536,
+        "exactly_one_components": 256,
+        "binary_assignment_space": 16384,
+        "reduced_candidate_assignments": 1536,
+        "local_enumeration_nodes": 0,
+        "local_pruned_nodes": 0,
+        "local_feasible_leaves": 1536,
+        "exactly_one_blocks": 0,
+        "block_compiled_components": 0,
+        "local_cache_hits": 0,
+        "redundant_constraints_removed": 0
+      },
+      "measured_default_calls": [
+        {
+          "repeat": 0,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.00591020000865683
+        },
+        {
+          "repeat": 1,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.005839999997988343
+        },
+        {
+          "repeat": 2,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.006991099973674864
+        },
+        {
+          "repeat": 3,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.005706100026145577
+        },
+        {
+          "repeat": 4,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.005440599983558059
+        },
+        {
+          "repeat": 5,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.005934700020588934
+        },
+        {
+          "repeat": 6,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.0062197999795898795
+        },
+        {
+          "repeat": 7,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.005654000036884099
+        },
+        {
+          "repeat": 8,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.0052637000335380435
+        },
+        {
+          "repeat": 9,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 549646,
+          "complete": true,
+          "seconds": 0.015233099984470755
+        }
+      ],
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_pair_candidates_known_calls": 10,
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes_known_calls": 10,
+      "full_profile_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "full_profile_states": {
+        "min": 8,
+        "median": 8.0,
+        "max": 8
+      },
+      "full_profile_events": {
+        "min": 8,
+        "median": 8.0,
+        "max": 8
+      }
+    },
+    {
+      "id": "048_primary_gas",
+      "name": "gas",
+      "n": 1024,
+      "h": 1,
+      "model_sha256": "1a79f2931a3fc303c7f48020b045c28ea39786134356947c1cbdd5f3950cd0fb",
+      "binary_variables": 6144,
+      "component_count": 1024,
+      "max_options": 3,
+      "local_size_histogram": {
+        "1": 956,
+        "2": 61,
+        "3": 7
+      },
+      "nontrivial_components": 68,
+      "nontrivial_fraction": 0.06640625,
+      "local_states": 1099,
+      "local_statistics": {
+        "component_count": 1024,
+        "local_states_raw": 5806,
+        "local_states": 1099,
+        "candidate_assignments": 6144,
+        "exactly_one_components": 1024,
+        "binary_assignment_space": 65536,
+        "reduced_candidate_assignments": 6144,
+        "local_enumeration_nodes": 0,
+        "local_pruned_nodes": 0,
+        "local_feasible_leaves": 6144,
+        "exactly_one_blocks": 0,
+        "block_compiled_components": 0,
+        "local_cache_hits": 0,
+        "redundant_constraints_removed": 0
+      },
+      "measured_default_calls": [
+        {
+          "repeat": 0,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.040119699959177524
+        },
+        {
+          "repeat": 1,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.03176670003449544
+        },
+        {
+          "repeat": 2,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.04391350003425032
+        },
+        {
+          "repeat": 3,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.032446400029584765
+        },
+        {
+          "repeat": 4,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.04063190001761541
+        },
+        {
+          "repeat": 5,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.03206540003884584
+        },
+        {
+          "repeat": 6,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.0334780000266619
+        },
+        {
+          "repeat": 7,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.040935900004114956
+        },
+        {
+          "repeat": 8,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.03136989998165518
+        },
+        {
+          "repeat": 9,
+          "route": "profile",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1895333,
+          "complete": true,
+          "seconds": 0.044588199991267174
+        }
+      ],
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_pair_candidates_known_calls": 10,
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes_known_calls": 10,
+      "full_profile_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "full_profile_states": {
+        "min": 1099,
+        "median": 1099.0,
+        "max": 1099
+      },
+      "full_profile_events": {
+        "min": 646,
+        "median": 646.0,
+        "max": 646
+      }
+    },
+    {
+      "id": "049_primary_gas",
+      "name": "gas",
+      "n": 1024,
+      "h": 8,
+      "model_sha256": "91f6a66180b81a62cf69b5492e16f4e434a302c86563b554ee48fe7989e213ab",
+      "binary_variables": 6144,
+      "component_count": 1024,
+      "max_options": 3,
+      "local_size_histogram": {
+        "1": 956,
+        "2": 61,
+        "3": 7
+      },
+      "nontrivial_components": 68,
+      "nontrivial_fraction": 0.06640625,
+      "local_states": 1099,
+      "local_statistics": {
+        "component_count": 1024,
+        "local_states_raw": 5806,
+        "local_states": 1099,
+        "candidate_assignments": 6144,
+        "exactly_one_components": 1024,
+        "binary_assignment_space": 65536,
+        "reduced_candidate_assignments": 6144,
+        "local_enumeration_nodes": 0,
+        "local_pruned_nodes": 0,
+        "local_feasible_leaves": 6144,
+        "exactly_one_blocks": 0,
+        "block_compiled_components": 0,
+        "local_cache_hits": 0,
+        "redundant_constraints_removed": 0
+      },
+      "measured_default_calls": [
+        {
+          "repeat": 0,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.02236940001603216
+        },
+        {
+          "repeat": 1,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.03162439999869093
+        },
+        {
+          "repeat": 2,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.022095699969213456
+        },
+        {
+          "repeat": 3,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.024084300035610795
+        },
+        {
+          "repeat": 4,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.023220499977469444
+        },
+        {
+          "repeat": 5,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.03228540002601221
+        },
+        {
+          "repeat": 6,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.02228009997634217
+        },
+        {
+          "repeat": 7,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.022170300013385713
+        },
+        {
+          "repeat": 8,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.021797900029923767
+        },
+        {
+          "repeat": 9,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1944331,
+          "complete": true,
+          "seconds": 0.03182490001199767
+        }
+      ],
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_pair_candidates_known_calls": 10,
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes_known_calls": 10,
+      "full_profile_pair_candidates": {
+        "min": 182,
+        "median": 182.0,
+        "max": 182
+      },
+      "full_profile_states": {
+        "min": 218,
+        "median": 218.0,
+        "max": 218
+      },
+      "full_profile_events": {
+        "min": 293,
+        "median": 293.0,
+        "max": 293
+      }
+    },
+    {
+      "id": "050_primary_gas",
+      "name": "gas",
+      "n": 1024,
+      "h": 32,
+      "model_sha256": "566dd7dc2431b6d054eef2c15827c6e3e731b8afb8595c1e200708379ffad067",
+      "binary_variables": 6144,
+      "component_count": 1024,
+      "max_options": 3,
+      "local_size_histogram": {
+        "1": 956,
+        "2": 61,
+        "3": 7
+      },
+      "nontrivial_components": 68,
+      "nontrivial_fraction": 0.06640625,
+      "local_states": 1099,
+      "local_statistics": {
+        "component_count": 1024,
+        "local_states_raw": 5806,
+        "local_states": 1099,
+        "candidate_assignments": 6144,
+        "exactly_one_components": 1024,
+        "binary_assignment_space": 65536,
+        "reduced_candidate_assignments": 6144,
+        "local_enumeration_nodes": 0,
+        "local_pruned_nodes": 0,
+        "local_feasible_leaves": 6144,
+        "exactly_one_blocks": 0,
+        "block_compiled_components": 0,
+        "local_cache_hits": 0,
+        "redundant_constraints_removed": 0
+      },
+      "measured_default_calls": [
+        {
+          "repeat": 0,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.02255460002925247
+        },
+        {
+          "repeat": 1,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.02203009999357164
+        },
+        {
+          "repeat": 2,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.022065900033339858
+        },
+        {
+          "repeat": 3,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.03237910004099831
+        },
+        {
+          "repeat": 4,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.02191449998645112
+        },
+        {
+          "repeat": 5,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.02248029998736456
+        },
+        {
+          "repeat": 6,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.022522600018419325
+        },
+        {
+          "repeat": 7,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.022313399997074157
+        },
+        {
+          "repeat": 8,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.02240950003033504
+        },
+        {
+          "repeat": 9,
+          "route": "closed_form_certificate",
+          "pair_candidates": 0,
+          "search_nodes": 0,
+          "objective": 1937921,
+          "complete": true,
+          "seconds": 0.021976099989842623
+        }
+      ],
+      "default_pair_candidates": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_pair_candidates_known_calls": 10,
+      "default_search_nodes": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "default_search_nodes_known_calls": 10,
+      "full_profile_pair_candidates": {
+        "min": 708,
+        "median": 708.0,
+        "max": 708
+      },
+      "full_profile_states": {
+        "min": 181,
+        "median": 181.0,
+        "max": 181
+      },
+      "full_profile_events": {
+        "min": 323,
+        "median": 323.0,
+        "max": 323
+      }
+    }
+  ],
+  "audit_implementation_sha256": "a53b24228c57e3213f8cc45f7bab033d15739234b50ebcb62310ffd331324962"
+}

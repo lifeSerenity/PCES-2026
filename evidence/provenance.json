@@ -1,0 +1,114 @@
+{
+  "source_files": {
+    "experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/audit_structure.py": "a53b24228c57e3213f8cc45f7bab033d15739234b50ebcb62310ffd331324962",
+    "experiments/comparators.py": "6f66318ec4d84d49f1001f5fc67d0b809bc2c7c7310ef80a502591596d95e78f",
+    "experiments/freeze_inputs.py": "5c4ca3dd2fabe94b870a0226ae264e636a28279bbe979ca001945559bb6f8fe8",
+    "experiments/matched.py": "f1a4ea13af6f11eb22bf2c1c345a52baeb71d5a66b585c6624fee9c99d6564e0",
+    "experiments/scenario.py": "560cfe3220b2c1878387419f585718978bec599416259f9f4af22564abe88019",
+    "experiments/scip_local_u0.py": "eb1cfd2852d15a4bca59adba0ae584a7dbce949a805b26a568b4795804925288",
+    "experiments/sss.py": "cef19b9a4bae432e9cf2299fb23879bef422cbc6116bb4c85add3bc68242f7ea",
+    "experiments/study.py": "7b6070d300f27193f9564a2c637c99b3433168408de8eb5a3b0f9a87f3c0b7c7",
+    "experiments/summarize.py": "5b4778d38a7d86b13ea076d59e6a4f60c093093d8b7786c6e340bead55938204",
+    "experiments/threshold_bnb.py": "1c9561b4a8a6902ca68d32b9e73b0bf92dd711be1d4665901ba84290b972e3dc",
+    "pces/__init__.py": "6948c645c4e0d2f4e58ebf4fedc5f574f00d1a3908e611d63e77e2fa3599ffcc",
+    "pces/__main__.py": "97cd9e9af6c48f9ba50664151f859ff8454f4192232b00711eb855eeeda95ca3",
+    "pces/automatic.py": "1082cfca152fbd11bd0b8e0a884296cee8f569b94bcca31d93b368723e0f2499",
+    "pces/balance.py": "25b766a78ba6b67fe78167a7494e743c17257f023479d778a53fa1186cf18aef",
+    "pces/compiler.py": "dc40b1b0eeec4c67749fb2318fcaed5ab66f38156dcfef3797c4012e586b976d",
+    "pces/conditioning.py": "190c1dc89a1f228a322227efaf6a8515f7e6a3deb47ad7586eb01af9d0c90478",
+    "pces/envelope.py": "8607f6bfd76d2945abe68bf7020bdb87fc150db8913bf5df01a374000d7c41bb",
+    "pces/metadata.py": "d52d3db9393b5162671f3330846df3a8bc68ce5844d489d27b7c781d336c8bbb",
+    "pces/model.py": "f5330d581f83b537e7d391fc7cbf396325a16280acf287c908c7722361c48998",
+    "pces/pareto.py": "4b8b5cbc45568b6537a0b82650ac481250e2a684dd50baf0b52ff016eb8c2955",
+    "pces/search.py": "6f9b53002c79ad2d7a54973e7a079c37b8a5f4ac551c0327337aaadd2f75b423",
+    "pces/solver.py": "25a2d3404df3447e3410862ffa0830d5869056c38c2ed4fc6cd04ce6acc82587"
+  },
+  "python": "3.11.17",
+  "system": "Windows-10-10.0.26300-SP0",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i5-14600K",
+    "memory_bytes": 34063437824,
+    "logical_cpus": 20,
+    "affinity": [
+      0
+    ]
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.6.0",
+    "cloudpickle": "3.1.2",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "threadpoolctl": "3.8.0",
+    "tzdata": "2026.6",
+    "psutil": "7.2.2",
+    "pyscipopt": "6.3.0",
+    "highspy": "1.15.1",
+    "ortools": "9.15.6755",
+    "absl-py": "2.4.0",
+    "immutabledict": "4.2.2",
+    "protobuf": "6.33.6",
+    "typing-extensions": "4.16.0",
+    "six": "1.17.0"
+  },
+  "lock_sha256": "55743c743b5e6412cda5422e50bc9861de6b1a0246c23d10146db10b35e2dbd0",
+  "protocols": {
+    "full": "b6692a36785caee3a92553304674322676699cc577750dc4832757d81a693e56",
+    "public": "ef82822e0a2127223a675faa5714af8e3d8d2b63611eb8a3a4248fe61cc6c6e8",
+    "gas": "0bf30ca91b04c721b9e57ceb8f9b099d411c21cba5c6a0b2970b89e4841f5eb8"
+  },
+  "counts": {
+    "full": {
+      "configurations": 329,
+      "primary": 45,
+      "calls": 7564,
+      "queries": 7738
+    },
+    "public": {
+      "configurations": 221,
+      "primary": 27,
+      "calls": 4756,
+      "queries": 4810
+    },
+    "gas": {
+      "configurations": 36,
+      "primary": 9,
+      "calls": 1254,
+      "queries": 1314
+    }
+  },
+  "primary": "One randomized schedule of 45 configurations, ten methods, ten repetitions. The three-method comparison is a subset of the same observations.",
+  "data_fit_seed": 20261105,
+  "schedule_seed": 20261111,
+  "python_hash_seed": 0,
+  "one_thread": true,
+  "measured_cases_sha256": "99ed2bf6ef167344c41f76268c480353ede335688f134d3014050690a3456f6c",
+  "public_models_sha256": "5d51281cf632b8a536b642a4411cb224283a387e86a3795d20b4b5db004c1a05",
+  "local_archive_digests": {
+    "main": {
+      "primary": "b7c8588a2e2ea2b6a710b1b74b8fae1ab40c25cfc31f2ff407cb5f77fff8b25b",
+      "policy": "3b8dcee8fa660c355bd7ac1afc041c1833dcbc46a45a7651fe2dcf63cd9287f5",
+      "opposed": "04e99d4c6ca0c5dba4bb8850c58bec4c6167b9522cd44eadf1e8038dd7c70333",
+      "full": "961e4bb373e931d2e66fa42b5b892eff1c0bab0caf95449e6c362a59b385d033",
+      "centered": "49888c910a36f12c724dfb19ca4021e5c1f23a938d34f6a96cdaf9f63c6dded5",
+      "batch": "d04f603a44060ecbe040ddc9a138a4adb1cbbce0da1579794d65598d6f79faaa",
+      "coupled": "793f67a98a7a89948a48153ae14a17e2d187fee9556b276e244e0bfe66744331",
+      "mechanism": "c4c2777d7c9b4ec1671723f57603ee3a9c7980a59431ceec59ac589ed398d823",
+      "merge": "da4d4e68c75a80ed102a18be3fc2e70e2588d02138ddd467aa08c5db28662d20",
+      "sensitivity": "e9fd0d7ed6ee886c12d6b527a0c8ba9785ad3cdc3e7babeca8a8538f4da605d8",
+      "index": "66c853f20c1817c438ccae23ea91680248de057fc1dfab8db524536a71ec3a05"
+    },
+    "replay_only": {
+      "primary": "7026ffa6766e2378e730d599dd602960d75510c571316687077b0157ed501076",
+      "centered": "96d97385540130619405bff5268a613d6c5c48fadf1a57f225e6935c58eea9b9",
+      "batch": "932b58310929d91590e15b122317c81753ac13b720f37ada62522e2a0446cb53",
+      "coupled": "2ffa96840117730e52c86f4f118cceab3d322c6438ba5b6f429de89ed1528de9",
+      "merge": "ae220c211afea20413c0b825f1df55866bab5eac42a15be103a19964e14969ff",
+      "index": "43d44a412b6c10cd1a5ba6af16a2a32b56916c9bc9d9da7b50279562a59f7f7a"
+    }
+  }
+}

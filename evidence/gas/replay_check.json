@@ -1,0 +1,87 @@
+{
+  "timing_scope": "Independent Gas replay. Only the main run contributes to benchmark timings.",
+  "matching_model_hashes": 36,
+  "matching_call_keys": 1254,
+  "matching_query_keys": 1314,
+  "identical_call_completion": 1254,
+  "identical_call_deadline_outcomes": 1254,
+  "changed_proof_status": 0,
+  "merge_profile_differences": 0,
+  "jointly_certified": 1284,
+  "equal_certified_objectives": 1284,
+  "equal_certified_decisions": 1284,
+  "reference_excluded": 0,
+  "reference_unavailable": 0,
+  "changed_upper": 8,
+  "changed_lower": 0,
+  "changed_intervals": 8,
+  "changed_by_case_method": {
+    "048_primary_gas/scenario": 8
+  },
+  "changed_upper_by_case_method": {
+    "048_primary_gas/scenario": 8
+  },
+  "primary_pces": {
+    "pairs": 90,
+    "identical_optima": 90,
+    "identical_decisions": 90
+  },
+  "focus_048_scip_cuts": {
+    "reference": 1895333,
+    "main": {
+      "upper": [
+        1896672,
+        1896780
+      ],
+      "lower": [
+        1894202,
+        1894202
+      ],
+      "cuts": [
+        16,
+        31
+      ],
+      "nodes": [
+        1,
+        1
+      ],
+      "seconds": [
+        1.0951626000460237,
+        1.950000100012403
+      ],
+      "native_status": {
+        "timelimit": 10
+      },
+      "optimal": 0,
+      "ontime": 10
+    },
+    "replay": {
+      "upper": [
+        1896672,
+        1896762
+      ],
+      "lower": [
+        1894202,
+        1894202
+      ],
+      "cuts": [
+        17,
+        30
+      ],
+      "nodes": [
+        1,
+        1
+      ],
+      "seconds": [
+        1.1369184000068344,
+        1.8634974000160582
+      ],
+      "native_status": {
+        "timelimit": 10
+      },
+      "optimal": 0,
+      "ontime": 10
+    },
+    "changed_upper": 8
+  }
+}

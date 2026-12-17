@@ -1,0 +1,923 @@
+{
+  "seed": 20261111,
+  "threads": 1,
+  "code_identity": "Each run records the SHA-256 of the solver and experiment sources before timing.",
+  "timing": "End-to-end worker time includes validation, construction, solving, recovery and internal original-row audit. Imports, file I/O, IPC and independent post-timing audit are excluded. SSS compares group-compilation stages after common local construction.",
+  "deadline": "A configuration is certified by its reporting deadline only if every repeated call proves all requested query optima within that wall duration.",
+  "supervisor": "Hard supervisor stop after max(30,10*soft_seconds); timed origin recorded as supervisor_wall and no witness fabricated.",
+  "ablations": "PCES ablations select options in the same solver.",
+  "benchmark_id": "PCES-Gas",
+  "data_scope": "Gas subset of the full protocol. Keep record-level inputs and decisions local.",
+  "references": "Certified integer objectives for untimed validation. The merge panel compares state profiles.",
+  "cases": [
+    {
+      "panel": "primary",
+      "name": "gas",
+      "n": 64,
+      "h": 1,
+      "budgets": [
+        7
+      ],
+      "id": "042_primary_gas",
+      "methods": [
+        "pces",
+        "profile",
+        "scan",
+        "scip",
+        "highs",
+        "cpsat",
+        "scip_local",
+        "scenario",
+        "bnb",
+        "scip_local_u0"
+      ],
+      "repetitions": 10,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "56cbf5629536544f552b12a2ce9dd0739e870341f87aa663f37d6484fc6738e4",
+      "references": {
+        "7": 127304
+      }
+    },
+    {
+      "panel": "primary",
+      "name": "gas",
+      "n": 64,
+      "h": 8,
+      "budgets": [
+        1
+      ],
+      "id": "043_primary_gas",
+      "methods": [
+        "pces",
+        "profile",
+        "scan",
+        "scip",
+        "highs",
+        "cpsat",
+        "scip_local",
+        "scenario",
+        "bnb",
+        "scip_local_u0"
+      ],
+      "repetitions": 10,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "fc97682ba6da385665640d11673db747388162704452fc5ec75cd04180ef0142",
+      "references": {
+        "1": 129909
+      }
+    },
+    {
+      "panel": "primary",
+      "name": "gas",
+      "n": 64,
+      "h": 32,
+      "budgets": [
+        1
+      ],
+      "id": "044_primary_gas",
+      "methods": [
+        "pces",
+        "profile",
+        "scan",
+        "scip",
+        "highs",
+        "cpsat",
+        "scip_local",
+        "scenario",
+        "bnb",
+        "scip_local_u0"
+      ],
+      "repetitions": 10,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "9e0ff81b16c3c16072408dd18a416d8bfb10be52db91f7c39d18ace9102f6f73",
+      "references": {
+        "1": 120281
+      }
+    },
+    {
+      "panel": "primary",
+      "name": "gas",
+      "n": 256,
+      "h": 1,
+      "budgets": [
+        26
+      ],
+      "id": "045_primary_gas",
+      "methods": [
+        "pces",
+        "profile",
+        "scan",
+        "scip",
+        "highs",
+        "cpsat",
+        "scip_local",
+        "scenario",
+        "bnb",
+        "scip_local_u0"
+      ],
+      "repetitions": 10,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "3eed9c8c9aa9d30275ad6b9140985f0a6a8c31cab1ff01d7275f939a87adc2a5",
+      "references": {
+        "26": 537466
+      }
+    },
+    {
+      "panel": "primary",
+      "name": "gas",
+      "n": 256,
+      "h": 8,
+      "budgets": [
+        4
+      ],
+      "id": "046_primary_gas",
+      "methods": [
+        "pces",
+        "profile",
+        "scan",
+        "scip",
+        "highs",
+        "cpsat",
+        "scip_local",
+        "scenario",
+        "bnb",
+        "scip_local_u0"
+      ],
+      "repetitions": 10,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "365fd6c0ed4d63408c39f8d5dfda0ac7653d879fa866a3f38dbc72e4cda73a61",
+      "references": {
+        "4": 544944
+      }
+    },
+    {
+      "panel": "primary",
+      "name": "gas",
+      "n": 256,
+      "h": 32,
+      "budgets": [
+        1
+      ],
+      "id": "047_primary_gas",
+      "methods": [
+        "pces",
+        "profile",
+        "scan",
+        "scip",
+        "highs",
+        "cpsat",
+        "scip_local",
+        "scenario",
+        "bnb",
+        "scip_local_u0"
+      ],
+      "repetitions": 10,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "756ff6553a4e5ba0e58b4c968f3526a45a1eee865f7b622d0b867b49bb0918e7",
+      "references": {
+        "1": 549646
+      }
+    },
+    {
+      "panel": "primary",
+      "name": "gas",
+      "n": 1024,
+      "h": 1,
+      "budgets": [
+        103
+      ],
+      "id": "048_primary_gas",
+      "methods": [
+        "pces",
+        "profile",
+        "scan",
+        "scip",
+        "highs",
+        "cpsat",
+        "scip_local",
+        "scenario",
+        "bnb",
+        "scip_local_u0"
+      ],
+      "repetitions": 10,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "1a79f2931a3fc303c7f48020b045c28ea39786134356947c1cbdd5f3950cd0fb",
+      "references": {
+        "103": 1895333
+      }
+    },
+    {
+      "panel": "primary",
+      "name": "gas",
+      "n": 1024,
+      "h": 8,
+      "budgets": [
+        13
+      ],
+      "id": "049_primary_gas",
+      "methods": [
+        "pces",
+        "profile",
+        "scan",
+        "scip",
+        "highs",
+        "cpsat",
+        "scip_local",
+        "scenario",
+        "bnb",
+        "scip_local_u0"
+      ],
+      "repetitions": 10,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "91f6a66180b81a62cf69b5492e16f4e434a302c86563b554ee48fe7989e213ab",
+      "references": {
+        "13": 1944331
+      }
+    },
+    {
+      "panel": "primary",
+      "name": "gas",
+      "n": 1024,
+      "h": 32,
+      "budgets": [
+        4
+      ],
+      "id": "050_primary_gas",
+      "methods": [
+        "pces",
+        "profile",
+        "scan",
+        "scip",
+        "highs",
+        "cpsat",
+        "scip_local",
+        "scenario",
+        "bnb",
+        "scip_local_u0"
+      ],
+      "repetitions": 10,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "566dd7dc2431b6d054eef2c15827c6e3e731b8afb8595c1e200708379ffad067",
+      "references": {
+        "4": 1937921
+      }
+    },
+    {
+      "panel": "centered",
+      "name": "gas",
+      "n": 256,
+      "h": 32,
+      "scale": 1,
+      "center": true,
+      "budget": 1,
+      "budgets": [
+        1
+      ],
+      "id": "051_stress_gas",
+      "methods": [
+        "pces",
+        "noreserve",
+        "profile"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "a7fc4cc458e56e8f103504bf0bb21ec955253bfe9b7143d3c027325f3e72abc7",
+      "references": {
+        "1": 423660
+      }
+    },
+    {
+      "panel": "centered",
+      "name": "gas",
+      "n": 256,
+      "h": 32,
+      "scale": 1,
+      "center": true,
+      "budget": 4,
+      "budgets": [
+        4
+      ],
+      "id": "052_stress_gas",
+      "methods": [
+        "pces",
+        "noreserve",
+        "profile"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "a7fc4cc458e56e8f103504bf0bb21ec955253bfe9b7143d3c027325f3e72abc7",
+      "references": {
+        "4": 423660
+      }
+    },
+    {
+      "panel": "centered",
+      "name": "gas",
+      "n": 256,
+      "h": 32,
+      "scale": 2,
+      "center": true,
+      "budget": 1,
+      "budgets": [
+        1
+      ],
+      "id": "053_stress_gas",
+      "methods": [
+        "pces",
+        "noreserve",
+        "profile"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "7be0ac94351793c39597476581073594dd618dc0967d25ec26e5a97992b1419a",
+      "references": {
+        "1": 405435
+      }
+    },
+    {
+      "panel": "centered",
+      "name": "gas",
+      "n": 256,
+      "h": 32,
+      "scale": 2,
+      "center": true,
+      "budget": 4,
+      "budgets": [
+        4
+      ],
+      "id": "054_stress_gas",
+      "methods": [
+        "pces",
+        "noreserve",
+        "profile"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "7be0ac94351793c39597476581073594dd618dc0967d25ec26e5a97992b1419a",
+      "references": {
+        "4": 403193
+      }
+    },
+    {
+      "panel": "centered",
+      "name": "gas",
+      "n": 256,
+      "h": 256,
+      "scale": 1,
+      "center": true,
+      "budget": 1,
+      "budgets": [
+        1
+      ],
+      "id": "055_stress_gas",
+      "methods": [
+        "pces",
+        "noreserve",
+        "profile"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "5e99e88e3ed0cd27676e2d9c91dfa15705f83f469c9f005a3589c9b7317c0da3",
+      "references": {
+        "1": 423660
+      }
+    },
+    {
+      "panel": "centered",
+      "name": "gas",
+      "n": 256,
+      "h": 256,
+      "scale": 2,
+      "center": true,
+      "budget": 1,
+      "budgets": [
+        1
+      ],
+      "id": "056_stress_gas",
+      "methods": [
+        "pces",
+        "noreserve",
+        "profile"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "b33496f51be0968e91d524bfb40b00859e7290f89bd062f4849023ce97bf1d26",
+      "references": {
+        "1": 405727
+      }
+    },
+    {
+      "panel": "coupled",
+      "name": "gas",
+      "n": 32,
+      "h": 8,
+      "cutset": 1,
+      "budgets": [
+        1
+      ],
+      "id": "057_coupled_gas",
+      "methods": [
+        "conditioned",
+        "scip"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.9,
+      "reporting_seconds": 3,
+      "requires_local_gas": true,
+      "sha256": "43d3139112747fc0b7b9d60de40fb67fe1f15cb7e8dcf7d392c9d3e3c5db55d6",
+      "references": {
+        "1": 60864
+      }
+    },
+    {
+      "panel": "coupled",
+      "name": "gas",
+      "n": 32,
+      "h": 8,
+      "cutset": 2,
+      "budgets": [
+        1
+      ],
+      "id": "058_coupled_gas",
+      "methods": [
+        "conditioned",
+        "scip"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.9,
+      "reporting_seconds": 3,
+      "requires_local_gas": true,
+      "sha256": "8bf38197c1502103764ab61ee0463749f1b745a97e9957ae9aafbbc2db7386aa",
+      "references": {
+        "1": 60864
+      }
+    },
+    {
+      "panel": "coupled",
+      "name": "gas",
+      "n": 32,
+      "h": 8,
+      "cutset": 3,
+      "budgets": [
+        1
+      ],
+      "id": "059_coupled_gas",
+      "methods": [
+        "conditioned",
+        "scip"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.9,
+      "reporting_seconds": 3,
+      "requires_local_gas": true,
+      "sha256": "d6550638ca26ef3f01db1aaa779526f12463db533ca3c63c7dd84a78b905c77c",
+      "references": {
+        "1": 60864
+      }
+    },
+    {
+      "panel": "coupled",
+      "name": "gas",
+      "n": 32,
+      "h": 8,
+      "cutset": 4,
+      "budgets": [
+        1
+      ],
+      "id": "060_coupled_gas",
+      "methods": [
+        "conditioned",
+        "scip"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.9,
+      "reporting_seconds": 3,
+      "requires_local_gas": true,
+      "sha256": "750413aa62196b23e62e730f663450d77777983d125cbff02c2d219e370fc78d",
+      "references": {
+        "1": 61530
+      }
+    },
+    {
+      "panel": "batch",
+      "name": "gas",
+      "n": 1024,
+      "h": 8,
+      "budgets": [
+        0,
+        1,
+        13,
+        64,
+        128
+      ],
+      "id": "061_batch_gas",
+      "methods": [
+        "pces",
+        "rebuild",
+        "scenario",
+        "scip"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 9.9,
+      "reporting_seconds": 10,
+      "requires_local_gas": true,
+      "sha256": "91f6a66180b81a62cf69b5492e16f4e434a302c86563b554ee48fe7989e213ab",
+      "references": {
+        "0": 2036146,
+        "1": 2027887,
+        "13": 1944331,
+        "64": 1670799,
+        "128": 1517903
+      }
+    },
+    {
+      "panel": "batch",
+      "name": "gas",
+      "n": 1024,
+      "h": 32,
+      "budgets": [
+        0,
+        1,
+        4,
+        16,
+        32
+      ],
+      "id": "062_batch_gas",
+      "methods": [
+        "pces",
+        "rebuild",
+        "scenario",
+        "scip"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 9.9,
+      "reporting_seconds": 10,
+      "requires_local_gas": true,
+      "sha256": "566dd7dc2431b6d054eef2c15827c6e3e731b8afb8595c1e200708379ffad067",
+      "references": {
+        "0": 2036146,
+        "1": 2009723,
+        "4": 1937921,
+        "16": 1686611,
+        "32": 1520980
+      }
+    },
+    {
+      "panel": "merge",
+      "name": "gas",
+      "n": 64,
+      "h": 8,
+      "budgets": [
+        1
+      ],
+      "id": "merge_043_primary_gas",
+      "merge_family": "merge_public",
+      "methods": [
+        "merge",
+        "sss"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.0,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "fc97682ba6da385665640d11673db747388162704452fc5ec75cd04180ef0142",
+      "references": {}
+    },
+    {
+      "panel": "merge",
+      "name": "gas",
+      "n": 64,
+      "h": 32,
+      "budgets": [
+        1
+      ],
+      "id": "merge_044_primary_gas",
+      "merge_family": "merge_public",
+      "methods": [
+        "merge",
+        "sss"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.0,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "9e0ff81b16c3c16072408dd18a416d8bfb10be52db91f7c39d18ace9102f6f73",
+      "references": {}
+    },
+    {
+      "panel": "merge",
+      "name": "gas",
+      "n": 256,
+      "h": 8,
+      "budgets": [
+        4
+      ],
+      "id": "merge_046_primary_gas",
+      "merge_family": "merge_public",
+      "methods": [
+        "merge",
+        "sss"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.0,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "365fd6c0ed4d63408c39f8d5dfda0ac7653d879fa866a3f38dbc72e4cda73a61",
+      "references": {}
+    },
+    {
+      "panel": "merge",
+      "name": "gas",
+      "n": 256,
+      "h": 32,
+      "budgets": [
+        1
+      ],
+      "id": "merge_047_primary_gas",
+      "merge_family": "merge_public",
+      "methods": [
+        "merge",
+        "sss"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.0,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "756ff6553a4e5ba0e58b4c968f3526a45a1eee865f7b622d0b867b49bb0918e7",
+      "references": {}
+    },
+    {
+      "panel": "merge",
+      "name": "gas",
+      "n": 1024,
+      "h": 8,
+      "budgets": [
+        13
+      ],
+      "id": "merge_049_primary_gas",
+      "merge_family": "merge_public",
+      "methods": [
+        "merge",
+        "sss"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.0,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "91f6a66180b81a62cf69b5492e16f4e434a302c86563b554ee48fe7989e213ab",
+      "references": {}
+    },
+    {
+      "panel": "merge",
+      "name": "gas",
+      "n": 1024,
+      "h": 32,
+      "budgets": [
+        4
+      ],
+      "id": "merge_050_primary_gas",
+      "merge_family": "merge_public",
+      "methods": [
+        "merge",
+        "sss"
+      ],
+      "repetitions": 3,
+      "soft_seconds": 2.0,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "566dd7dc2431b6d054eef2c15827c6e3e731b8afb8595c1e200708379ffad067",
+      "references": {}
+    },
+    {
+      "panel": "index",
+      "name": "gas",
+      "n": 64,
+      "h": 1,
+      "budgets": [
+        7
+      ],
+      "id": "index_042_primary_gas",
+      "methods": [
+        "profile",
+        "scan"
+      ],
+      "repetitions": 12,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "56cbf5629536544f552b12a2ce9dd0739e870341f87aa663f37d6484fc6738e4",
+      "references": {
+        "7": 127304
+      }
+    },
+    {
+      "panel": "index",
+      "name": "gas",
+      "n": 64,
+      "h": 8,
+      "budgets": [
+        1
+      ],
+      "id": "index_043_primary_gas",
+      "methods": [
+        "profile",
+        "scan"
+      ],
+      "repetitions": 12,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "fc97682ba6da385665640d11673db747388162704452fc5ec75cd04180ef0142",
+      "references": {
+        "1": 129909
+      }
+    },
+    {
+      "panel": "index",
+      "name": "gas",
+      "n": 64,
+      "h": 32,
+      "budgets": [
+        1
+      ],
+      "id": "index_044_primary_gas",
+      "methods": [
+        "profile",
+        "scan"
+      ],
+      "repetitions": 12,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "9e0ff81b16c3c16072408dd18a416d8bfb10be52db91f7c39d18ace9102f6f73",
+      "references": {
+        "1": 120281
+      }
+    },
+    {
+      "panel": "index",
+      "name": "gas",
+      "n": 256,
+      "h": 1,
+      "budgets": [
+        26
+      ],
+      "id": "index_045_primary_gas",
+      "methods": [
+        "profile",
+        "scan"
+      ],
+      "repetitions": 12,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "3eed9c8c9aa9d30275ad6b9140985f0a6a8c31cab1ff01d7275f939a87adc2a5",
+      "references": {
+        "26": 537466
+      }
+    },
+    {
+      "panel": "index",
+      "name": "gas",
+      "n": 256,
+      "h": 8,
+      "budgets": [
+        4
+      ],
+      "id": "index_046_primary_gas",
+      "methods": [
+        "profile",
+        "scan"
+      ],
+      "repetitions": 12,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "365fd6c0ed4d63408c39f8d5dfda0ac7653d879fa866a3f38dbc72e4cda73a61",
+      "references": {
+        "4": 544944
+      }
+    },
+    {
+      "panel": "index",
+      "name": "gas",
+      "n": 256,
+      "h": 32,
+      "budgets": [
+        1
+      ],
+      "id": "index_047_primary_gas",
+      "methods": [
+        "profile",
+        "scan"
+      ],
+      "repetitions": 12,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "756ff6553a4e5ba0e58b4c968f3526a45a1eee865f7b622d0b867b49bb0918e7",
+      "references": {
+        "1": 549646
+      }
+    },
+    {
+      "panel": "index",
+      "name": "gas",
+      "n": 1024,
+      "h": 1,
+      "budgets": [
+        103
+      ],
+      "id": "index_048_primary_gas",
+      "methods": [
+        "profile",
+        "scan"
+      ],
+      "repetitions": 12,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "1a79f2931a3fc303c7f48020b045c28ea39786134356947c1cbdd5f3950cd0fb",
+      "references": {
+        "103": 1895333
+      }
+    },
+    {
+      "panel": "index",
+      "name": "gas",
+      "n": 1024,
+      "h": 8,
+      "budgets": [
+        13
+      ],
+      "id": "index_049_primary_gas",
+      "methods": [
+        "profile",
+        "scan"
+      ],
+      "repetitions": 12,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "91f6a66180b81a62cf69b5492e16f4e434a302c86563b554ee48fe7989e213ab",
+      "references": {
+        "13": 1944331
+      }
+    },
+    {
+      "panel": "index",
+      "name": "gas",
+      "n": 1024,
+      "h": 32,
+      "budgets": [
+        4
+      ],
+      "id": "index_050_primary_gas",
+      "methods": [
+        "profile",
+        "scan"
+      ],
+      "repetitions": 12,
+      "soft_seconds": 1.9,
+      "reporting_seconds": 2,
+      "requires_local_gas": true,
+      "sha256": "566dd7dc2431b6d054eef2c15827c6e3e731b8afb8595c1e200708379ffad067",
+      "references": {
+        "4": 1937921
+      }
+    }
+  ],
+  "parent_full_protocol_sha256": "b6692a36785caee3a92553304674322676699cc577750dc4832757d81a693e56",
+  "scheduled_cases_sha256": "29d8681a93b1e69d3caaac5c79e457b861706d1cbabe0ab3a791701372187c1f",
+  "matched_comparison": "Filter the primary records to pces, scip_local and scip_local_u0. No additional timing."
+}

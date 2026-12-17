@@ -1,0 +1,84 @@
+{
+  "instance": {
+    "n": 6,
+    "b": [
+      0,
+      4,
+      10,
+      0,
+      4,
+      10
+    ],
+    "base_offset": 0,
+    "gamma": 0,
+    "sources": [
+      {
+        "name": "s",
+        "scope": [
+          0,
+          1,
+          2
+        ],
+        "coeff": [
+          10,
+          0,
+          -10
+        ],
+        "offset": 0
+      },
+      {
+        "name": "s2",
+        "scope": [
+          3,
+          4,
+          5
+        ],
+        "coeff": [
+          10,
+          0,
+          -10
+        ],
+        "offset": 0
+      }
+    ],
+    "constraints": [
+      {
+        "name": "choose",
+        "scope": [
+          0,
+          1,
+          2
+        ],
+        "coeff": [
+          1,
+          1,
+          1
+        ],
+        "lb": 1,
+        "ub": 1
+      },
+      {
+        "name": "choose2",
+        "scope": [
+          3,
+          4,
+          5
+        ],
+        "coeff": [
+          1,
+          1,
+          1
+        ],
+        "lb": 1,
+        "ub": 1
+      }
+    ]
+  },
+  "spec": {
+    "source_groups": [
+      "g",
+      "g"
+    ],
+    "budget": 1
+  }
+}

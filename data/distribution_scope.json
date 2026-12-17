@@ -1,0 +1,69 @@
+{
+  "public_datasets": [
+    "room",
+    "occupancy",
+    "banknote"
+  ],
+  "public_configurations": 221,
+  "local_only_record_datasets": [
+    "har",
+    "gas"
+  ],
+  "full_local_configurations": 329,
+  "local_only_configurations": {
+    "har": 72,
+    "gas": 36
+  },
+  "public_panel_counts": {
+    "primary": 27,
+    "centered": 18,
+    "coupled": 12,
+    "batch": 6,
+    "mechanism": 24,
+    "policy": 44,
+    "opposed": 12,
+    "full": 2,
+    "merge": 37,
+    "sensitivity": 12,
+    "index": 27
+  },
+  "full_protocol_path": "experiments/protocol_full.json",
+  "full_protocol_sha256": "b6692a36785caee3a92553304674322676699cc577750dc4832757d81a693e56",
+  "public_protocol_sha256": "ef82822e0a2127223a675faa5714af8e3d8d2b63611eb8a3a4248fe61cc6c6e8",
+  "public_models_sha256": "5d51281cf632b8a536b642a4411cb224283a387e86a3795d20b4b5db004c1a05",
+  "gas_protocol_path": "experiments/protocol_gas.json",
+  "gas_protocol_sha256": "0bf30ca91b04c721b9e57ceb8f9b099d411c21cba5c6a0b2970b89e4841f5eb8",
+  "full_panel_counts": {
+    "primary": 45,
+    "centered": 30,
+    "coupled": 20,
+    "batch": 10,
+    "mechanism": 24,
+    "policy": 66,
+    "opposed": 20,
+    "full": 2,
+    "merge": 49,
+    "sensitivity": 18,
+    "index": 45
+  },
+  "counts": {
+    "full": {
+      "configurations": 329,
+      "primary": 45,
+      "calls": 7564,
+      "queries": 7738
+    },
+    "public": {
+      "configurations": 221,
+      "primary": 27,
+      "calls": 4756,
+      "queries": 4810
+    },
+    "gas": {
+      "configurations": 36,
+      "primary": 9,
+      "calls": 1254,
+      "queries": 1314
+    }
+  }
+}
